@@ -1,0 +1,137 @@
+Missing Python executable 'D:\CCDAD 2\M Ridha azizi\.venv\Scripts\python.exe', defaulting to 'D:\CCDAD 2\M Ridha azizi\.venv\Lib\site-packages\pyspark\bin\..' for SPARK_HOME environment variable. Please install Python or specify the correct Python executable in PYSPARK_DRIVER_PYTHON or PYSPARK_PYTHON environment variable to detect SPARK_HOME safely.
+
+Coeurs : 2  |  Partitions des donnees : 21  |  Fichiers : ['copie00_Friday-WorkingHours-Afternoon-DDos.pcap_ISCX.csv', 'copie00_Friday-WorkingHours-Afternoon-PortScan.pcap_ISCX.csv', 'copie00_Friday-WorkingHours-Morning.pcap_ISCX.csv', 'copie00_Monday-WorkingHours.pcap_ISCX.csv', 'copie00_Thursday-WorkingHours-Afternoon-Infilteration.pcap_ISCX.csv', 'copie00_Thursday-WorkingHours-Morning-WebAttacks.pcap_ISCX.csv', 'copie00_Tuesday-WorkingHours.pcap_ISCX.csv', 'copie00_Wednesday-workingHours.pcap_ISCX.csv', 'copie01_Friday-WorkingHours-Afternoon-DDos.pcap_ISCX.csv', 'copie01_Friday-WorkingHours-Afternoon-PortScan.pcap_ISCX.csv', 'copie01_Friday-WorkingHours-Morning.pcap_ISCX.csv', 'copie01_Monday-WorkingHours.pcap_ISCX.csv', 'copie01_Thursday-WorkingHours-Afternoon-Infilteration.pcap_ISCX.csv', 'copie01_Thursday-WorkingHours-Morning-WebAttacks.pcap_ISCX.csv', 'copie01_Tuesday-WorkingHours.pcap_ISCX.csv', 'copie01_Wednesday-workingHours.pcap_ISCX.csv']
+
+=== protocoles ===
+              flux    paquets       octets
+Protocol                                  
+TCP        3659108  103778928  93954706110
+UDP        1998986    7704160    659736320
+Autre (0)     3392     359172            0
+
+=== top_ip_sources ===
+                  flux       octets
+Source IP                          
+172.16.0.1     1118494   5997480264
+192.168.10.3    597980    178066520
+192.168.10.8    430560   2597192410
+192.168.10.5    340220   3168081416
+192.168.10.9    305072   2924968782
+192.168.10.12   292504   2229957534
+192.168.10.15   292072  43445792596
+192.168.10.14   281984  20759824676
+192.168.10.17   246374   2360230716
+192.168.10.16   244108   2369689180
+
+=== top_ip_destinations ===
+                   flux      octets
+Destination IP                     
+192.168.10.3    1370902   594071408
+192.168.10.50   1167924  6047304568
+192.168.10.1     588154   118958002
+192.168.10.25    157150     4205174
+192.168.10.5     112850     7900012
+172.16.0.1        96596   544712342
+192.168.10.15     80114     6337972
+192.168.10.9      78660     5883004
+192.168.10.14     78074    11340556
+192.168.10.12     76310     6014292
+
+=== top_ports_destination ===
+         flux
+port         
+53    1915942
+80    1237868
+443   1011420
+123     47760
+22      33882
+21      27044
+137     15834
+389     12812
+88      11160
+465      7634
+SUCCESS: The process with PID 3888 (child process of PID 20484) has been terminated.
+SUCCESS: The process with PID 20484 (child process of PID 12148) has been terminated.
+SUCCESS: The process with PID 12148 (child process of PID 9320) has been terminated.
+
+--- ERREURS ---
+The system cannot find the path specified.
+WARNING: Using incubator modules: jdk.incubator.vector
+26/11/12 23:11:30 WARN Shell: Did not find winutils.exe: java.io.FileNotFoundException: java.io.FileNotFoundException: HADOOP_HOME and hadoop.home.dir are unset. -see https://cwiki.apache.org/confluence/display/HADOOP2/WindowsProblems
+Using Spark's default log4j profile: org/apache/spark/log4j2-defaults.properties
+Setting default log level to "WARN".
+To adjust logging level use sc.setLogLevel(newLevel). For SparkR, use setLogLevel(newLevel).
+D:\CCDAD 2\M Ridha azizi\.venv\Lib\site-packages\pyspark\testing\utils.py:127: FutureWarning: PySpark does not yet fully support pandas >= 3.0.0. Some features may not work correctly. It is recommended to use pandas < 3.0.0 for now.
+  require_minimum_pandas_version()
+26/11/12 23:11:31 WARN NativeCodeLoader: Unable to load native-hadoop library for your platform... using builtin-java classes where applicable
+D:\CCDAD 2\M Ridha azizi\.venv\Lib\site-packages\pyspark\sql\pandas\conversion.py:324: FutureWarning: PySpark does not yet fully support pandas >= 3.0.0. Some features may not work correctly. It is recommended to use pandas < 3.0.0 for now.
+  require_minimum_pandas_version()
+D:\CCDAD 2\M Ridha azizi\.venv\Lib\site-packages\pyspark\sql\pandas\conversion.py:374: UserWarning: toPandas attempted Arrow optimization because 'spark.sql.execution.arrow.pyspark.enabled' is set to true; however, failed by the reason below:
+  [PACKAGE_NOT_INSTALLED] PyArrow >= 18.0.0 must be installed; however, it was not found.
+Attempting non-optimization as 'spark.sql.execution.arrow.pyspark.fallback.enabled' is set to true.
+  warn(msg)
+D:\CCDAD 2\M Ridha azizi\.venv\Lib\site-packages\pyspark\sql\pandas\conversion.py:324: FutureWarning: PySpark does not yet fully support pandas >= 3.0.0. Some features may not work correctly. It is recommended to use pandas < 3.0.0 for now.
+  require_minimum_pandas_version()
+D:\CCDAD 2\M Ridha azizi\.venv\Lib\site-packages\pyspark\sql\pandas\conversion.py:374: UserWarning: toPandas attempted Arrow optimization because 'spark.sql.execution.arrow.pyspark.enabled' is set to true; however, failed by the reason below:
+  [PACKAGE_NOT_INSTALLED] PyArrow >= 18.0.0 must be installed; however, it was not found.
+Attempting non-optimization as 'spark.sql.execution.arrow.pyspark.fallback.enabled' is set to true.
+  warn(msg)
+D:\CCDAD 2\M Ridha azizi\.venv\Lib\site-packages\pyspark\sql\pandas\conversion.py:324: FutureWarning: PySpark does not yet fully support pandas >= 3.0.0. Some features may not work correctly. It is recommended to use pandas < 3.0.0 for now.
+  require_minimum_pandas_version()
+D:\CCDAD 2\M Ridha azizi\.venv\Lib\site-packages\pyspark\sql\pandas\conversion.py:374: UserWarning: toPandas attempted Arrow optimization because 'spark.sql.execution.arrow.pyspark.enabled' is set to true; however, failed by the reason below:
+  [PACKAGE_NOT_INSTALLED] PyArrow >= 18.0.0 must be installed; however, it was not found.
+Attempting non-optimization as 'spark.sql.execution.arrow.pyspark.fallback.enabled' is set to true.
+  warn(msg)
+D:\CCDAD 2\M Ridha azizi\.venv\Lib\site-packages\pyspark\sql\pandas\conversion.py:324: FutureWarning: PySpark does not yet fully support pandas >= 3.0.0. Some features may not work correctly. It is recommended to use pandas < 3.0.0 for now.
+  require_minimum_pandas_version()
+D:\CCDAD 2\M Ridha azizi\.venv\Lib\site-packages\pyspark\sql\pandas\conversion.py:374: UserWarning: toPandas attempted Arrow optimization because 'spark.sql.execution.arrow.pyspark.enabled' is set to true; however, failed by the reason below:
+  [PACKAGE_NOT_INSTALLED] PyArrow >= 18.0.0 must be installed; however, it was not found.
+Attempting non-optimization as 'spark.sql.execution.arrow.pyspark.fallback.enabled' is set to true.
+  warn(msg)
+D:\CCDAD 2\M Ridha azizi\.venv\Lib\site-packages\pyspark\sql\pandas\conversion.py:324: FutureWarning: PySpark does not yet fully support pandas >= 3.0.0. Some features may not work correctly. It is recommended to use pandas < 3.0.0 for now.
+  require_minimum_pandas_version()
+D:\CCDAD 2\M Ridha azizi\.venv\Lib\site-packages\pyspark\sql\pandas\conversion.py:374: UserWarning: toPandas attempted Arrow optimization because 'spark.sql.execution.arrow.pyspark.enabled' is set to true; however, failed by the reason below:
+  [PACKAGE_NOT_INSTALLED] PyArrow >= 18.0.0 must be installed; however, it was not found.
+Attempting non-optimization as 'spark.sql.execution.arrow.pyspark.fallback.enabled' is set to true.
+  warn(msg)
+D:\CCDAD 2\M Ridha azizi\.venv\Lib\site-packages\pyspark\sql\pandas\conversion.py:324: FutureWarning: PySpark does not yet fully support pandas >= 3.0.0. Some features may not work correctly. It is recommended to use pandas < 3.0.0 for now.
+  require_minimum_pandas_version()
+D:\CCDAD 2\M Ridha azizi\.venv\Lib\site-packages\pyspark\sql\pandas\conversion.py:374: UserWarning: toPandas attempted Arrow optimization because 'spark.sql.execution.arrow.pyspark.enabled' is set to true; however, failed by the reason below:
+  [PACKAGE_NOT_INSTALLED] PyArrow >= 18.0.0 must be installed; however, it was not found.
+Attempting non-optimization as 'spark.sql.execution.arrow.pyspark.fallback.enabled' is set to true.
+  warn(msg)
+D:\CCDAD 2\M Ridha azizi\.venv\Lib\site-packages\pyspark\sql\pandas\types.py:786: FutureWarning: PySpark does not yet fully support pandas >= 3.0.0. Some features may not work correctly. It is recommended to use pandas < 3.0.0 for now.
+  require_minimum_pandas_version()
+D:\CCDAD 2\M Ridha azizi\.venv\Lib\site-packages\pyspark\sql\pandas\conversion.py:324: FutureWarning: PySpark does not yet fully support pandas >= 3.0.0. Some features may not work correctly. It is recommended to use pandas < 3.0.0 for now.
+  require_minimum_pandas_version()
+D:\CCDAD 2\M Ridha azizi\.venv\Lib\site-packages\pyspark\sql\pandas\conversion.py:374: UserWarning: toPandas attempted Arrow optimization because 'spark.sql.execution.arrow.pyspark.enabled' is set to true; however, failed by the reason below:
+  [PACKAGE_NOT_INSTALLED] PyArrow >= 18.0.0 must be installed; however, it was not found.
+Attempting non-optimization as 'spark.sql.execution.arrow.pyspark.fallback.enabled' is set to true.
+  warn(msg)
+D:\CCDAD 2\M Ridha azizi\.venv\Lib\site-packages\pyspark\sql\pandas\types.py:786: FutureWarning: PySpark does not yet fully support pandas >= 3.0.0. Some features may not work correctly. It is recommended to use pandas < 3.0.0 for now.
+  require_minimum_pandas_version()
+D:\CCDAD 2\M Ridha azizi\.venv\Lib\site-packages\pyspark\sql\pandas\conversion.py:324: FutureWarning: PySpark does not yet fully support pandas >= 3.0.0. Some features may not work correctly. It is recommended to use pandas < 3.0.0 for now.
+  require_minimum_pandas_version()
+D:\CCDAD 2\M Ridha azizi\.venv\Lib\site-packages\pyspark\sql\pandas\conversion.py:374: UserWarning: toPandas attempted Arrow optimization because 'spark.sql.execution.arrow.pyspark.enabled' is set to true; however, failed by the reason below:
+  [PACKAGE_NOT_INSTALLED] PyArrow >= 18.0.0 must be installed; however, it was not found.
+Attempting non-optimization as 'spark.sql.execution.arrow.pyspark.fallback.enabled' is set to true.
+  warn(msg)
+D:\CCDAD 2\M Ridha azizi\.venv\Lib\site-packages\pyspark\sql\pandas\types.py:786: FutureWarning: PySpark does not yet fully support pandas >= 3.0.0. Some features may not work correctly. It is recommended to use pandas < 3.0.0 for now.
+  require_minimum_pandas_version()
+D:\CCDAD 2\M Ridha azizi\.venv\Lib\site-packages\pyspark\sql\pandas\conversion.py:324: FutureWarning: PySpark does not yet fully support pandas >= 3.0.0. Some features may not work correctly. It is recommended to use pandas < 3.0.0 for now.
+  require_minimum_pandas_version()
+D:\CCDAD 2\M Ridha azizi\.venv\Lib\site-packages\pyspark\sql\pandas\conversion.py:374: UserWarning: toPandas attempted Arrow optimization because 'spark.sql.execution.arrow.pyspark.enabled' is set to true; however, failed by the reason below:
+  [PACKAGE_NOT_INSTALLED] PyArrow >= 18.0.0 must be installed; however, it was not found.
+Attempting non-optimization as 'spark.sql.execution.arrow.pyspark.fallback.enabled' is set to true.
+  warn(msg)
+D:\CCDAD 2\M Ridha azizi\.venv\Lib\site-packages\pyspark\sql\pandas\types.py:786: FutureWarning: PySpark does not yet fully support pandas >= 3.0.0. Some features may not work correctly. It is recommended to use pandas < 3.0.0 for now.
+  require_minimum_pandas_version()
+Traceback (most recent call last):
+  File "D:\CCDAD 2\M Ridha azizi\analyse_parallele.py", line 296, in <module>
+    main()
+  File "D:\CCDAD 2\M Ridha azizi\analyse_parallele.py", line 263, in main
+    print(f"\n=== {nom} ===\n{table.to_string()}")
+  File "C:\Users\hamza\AppData\Local\Programs\Python\Python311\Lib\encodings\cp1252.py", line 19, in encode
+    return codecs.charmap_encode(input,self.errors,encoding_table)[0]
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+UnicodeEncodeError: 'charmap' codec can't encode character '\x96' in position 473: character maps to <undefined>

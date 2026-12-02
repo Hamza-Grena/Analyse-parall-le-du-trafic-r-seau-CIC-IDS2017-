@@ -1,0 +1,67 @@
+
+Fichiers : ['copie00_Friday-WorkingHours-Afternoon-DDos.pcap_ISCX.csv', 'copie00_Friday-WorkingHours-Afternoon-PortScan.pcap_ISCX.csv', 'copie00_Friday-WorkingHours-Morning.pcap_ISCX.csv', 'copie00_Monday-WorkingHours.pcap_ISCX.csv', 'copie00_Thursday-WorkingHours-Afternoon-Infilteration.pcap_ISCX.csv', 'copie00_Thursday-WorkingHours-Morning-WebAttacks.pcap_ISCX.csv', 'copie00_Tuesday-WorkingHours.pcap_ISCX.csv', 'copie00_Wednesday-workingHours.pcap_ISCX.csv']
+
+=== volume ===
+              valeur
+flux         2830743
+paquets     55921130
+octets   47307221215
+
+=== protocoles ===
+              flux   paquets       octets
+TCP        1829554  51889464  46977353055
+UDP         999493   3852080    329868160
+Autre (0)     1696    179586            0
+
+=== top_ip_sources ===
+                 flux       octets
+Source IP                         
+172.16.0.1     559247   2998740132
+192.168.10.3   298990     89033260
+192.168.10.8   215280   1298596205
+192.168.10.5   170110   1584040708
+192.168.10.9   152536   1462484391
+192.168.10.12  146252   1114978767
+192.168.10.15  146036  21722896298
+192.168.10.14  140992  10379912338
+192.168.10.17  123187   1180115358
+192.168.10.16  122054   1184844590
+
+=== top_ip_destinations ===
+                  flux      octets
+Destination IP                    
+192.168.10.3    685451   297035704
+192.168.10.50   583962  3023652284
+192.168.10.1    294077    59479001
+192.168.10.25    78575     2102587
+192.168.10.5     56425     3950006
+172.16.0.1       48298   272356171
+192.168.10.15    40057     3168986
+192.168.10.9     39330     2941502
+192.168.10.14    39037     5670278
+192.168.10.12    38155     3007146
+
+=== top_ports_destination ===
+        flux
+port        
+53    957971
+80    618934
+443   505710
+123    23880
+22     16941
+21     13522
+137     7917
+389     6406
+88      5580
+465     3817
+
+--- ERREURS ---
+Traceback (most recent call last):
+  File "D:\CCDAD 2\M Ridha azizi\analyse_sequentielle.py", line 211, in <module>
+    main()
+  File "D:\CCDAD 2\M Ridha azizi\analyse_sequentielle.py", line 183, in main
+    print(f"\n=== {nom} ===\n{table.to_string()}")
+  File "C:\Users\hamza\AppData\Local\Programs\Python\Python311\Lib\encodings\cp1252.py", line 19, in encode
+    return codecs.charmap_encode(input,self.errors,encoding_table)[0]
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+UnicodeEncodeError: 'charmap' codec can't encode character '\x96' in position 473: character maps to <undefined>

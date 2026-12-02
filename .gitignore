@@ -1,0 +1,5 @@
+.venv/ 
+donnees/
+jeux_bench/
+resultats_parallele/
+resultats_sequentiel/

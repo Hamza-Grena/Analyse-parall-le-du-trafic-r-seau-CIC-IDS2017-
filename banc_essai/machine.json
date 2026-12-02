@@ -1,0 +1,28 @@
+{
+  "date": "2026-11-12T23:13:20",
+  "systeme": "Windows 10",
+  "processeur": "Intel64 Family 6 Model 183 Stepping 1, GenuineIntel",
+  "coeurs_logiques": 20,
+  "python": "3.11.8",
+  "pandas": "3.1.1",
+  "pyspark": "4.3.0",
+  "fichiers_base": [
+    "Friday-WorkingHours-Afternoon-DDos.pcap_ISCX.csv",
+    "Friday-WorkingHours-Afternoon-PortScan.pcap_ISCX.csv",
+    "Friday-WorkingHours-Morning.pcap_ISCX.csv",
+    "Monday-WorkingHours.pcap_ISCX.csv",
+    "Thursday-WorkingHours-Afternoon-Infilteration.pcap_ISCX.csv",
+    "Thursday-WorkingHours-Morning-WebAttacks.pcap_ISCX.csv",
+    "Tuesday-WorkingHours.pcap_ISCX.csv",
+    "Wednesday-workingHours.pcap_ISCX.csv"
+  ],
+  "facteurs": [
+    1,
+    2
+  ],
+  "coeurs": [
+    1,
+    2
+  ],
+  "repetitions": 2
+}
